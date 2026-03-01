@@ -6,15 +6,13 @@ This project focuses on automated asset discovery and external attack surface ma
 ## Key Features
 * **Automated Asset Mapping**: Discovering subdomains, IP ranges, and cloud instances associated with a target organization.
 * **Attack Surface Evaluation**: Identifying potential entry points and exposed services.
-* **Data Visualization**: Utilizing Jupyter Notebook for interactive data exploration and clear reporting.
+* **Data Visualization**: Interactive data exploration and clear reporting within the notebook.
 * **Security Insights**: Analyzing DNS records, SSL certificates, and web headers to find misconfigurations.
 
 ## Technical Stack
 * **Language**: Python 3.x (Jupyter Notebook)
-* **Environment**: Integrated analysis within the `.ipynb` framework for reproducible research.
-* **Techniques**: OSINT, DNS Enumeration, Port Scanning Analysis.
+* **Environment**: Integrated analysis within the `discovery.ipynb` framework.
+* **Core Skills**: OSINT, DNS Enumeration, Network Analysis.
 
-## How to Use
-1. Clone the repository.
-2. Ensure you have Jupyter installed (`pip install jupyter`).
-3. Open `discovery.ipynb` to view the analysis and run the cells.
+## Preview
+*Note: This notebook includes pre-rendered outputs and visualizations for immediate review.*
